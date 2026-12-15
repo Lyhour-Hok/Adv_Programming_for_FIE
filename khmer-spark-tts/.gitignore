@@ -1,0 +1,19 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local model weights, checkpoints & datasets (stored on Google Drive / HF Hub)
+Spark-TTS/
+Spark-TTS-0.5B/
+SparkTTS_Khmer/
+khmer_sparktts_tokenized/
+outputs/
+*.wav
+*.bin
+*.safetensors
+*.pt
+
+# Environment & secrets
+.env
+*.token
